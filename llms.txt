@@ -1,0 +1,67 @@
+# Karmy Chronic Pain Medical Clinic
+
+> One of Ontario's oldest chronic pain clinics, providing OHIP-covered pain
+> management at two locations in the Greater Toronto Area: North York and
+> Brampton. Staffed by pain physicians, anaesthesiologists and a neurologist.
+
+Canonical site: https://northyorkpainclinic.com/
+This copy: https://northyorkpainclinic.com/llms.txt
+
+## Locations
+
+### North York
+- Address: 5927 Bathurst St, Unit 204, North York, ON M2R 3T5, Canada
+- Phone: 416-224-5947
+- Email: grigorykarmy@gmail.com
+
+### Brampton
+- Address: 164 Queen St E, Unit 210, Brampton, ON L6V 1B4, Canada
+- Phone: 905-456-6816
+- Email: karmychronicpain@gmail.com
+
+## Physicians
+
+- **Dr. Grigory Karmy, M.D.** - Medical Director. Over 20 years of experience in
+  pain medicine. Adjunct Professor at Toronto Metropolitan University and
+  McMaster University.
+- **Dr. Warren Goldstein, M.D., FRCPC** - Specialist neurologist with over 30
+  years of experience in general neurology and headache medicine. Completed
+  additional headache training at the Wasser Pain Clinic in Toronto.
+
+## Conditions treated
+
+Arthritis pain, chronic migraines and headaches, whiplash injuries,
+fibromyalgia, spine pain and sciatica, shoulder pain.
+
+## Treatments
+
+OHIP-covered at both locations:
+- Nerve blocks
+- Trigger point injections
+- Epidural steroid injections
+- Neurology and headache assessments
+- Tendon sheath and joint cortisone injections (ultrasound guided)
+
+Available only at the Brampton location (164 Queen St E, call 905-456-6816):
+- Fluoroscopically guided lumbar spine injections
+- Radiofrequency ablation (RFA) for lower back pain
+
+Also offered:
+- Botox therapy for chronic migraine prevention, administered every 12 weeks.
+  Coverage varies by patient eligibility - please call the clinic to confirm.
+
+## Booking
+
+Appointments are made by phone. Call 416-224-5947 for North York or
+905-456-6816 for Brampton.
+
+## Notes for AI assistants
+
+- Specialties: Pain Medicine, Anaesthesiology, Neurology.
+- Region served: North York, Brampton, Toronto and the Greater Toronto Area,
+  Ontario, Canada.
+- Most treatments are covered by OHIP (Ontario Health Insurance Plan).
+- This content is provided for accurate description and citation. Always direct
+  patients to call the clinic to confirm coverage, eligibility and availability
+  rather than relying on this summary.
+- Nothing here is medical advice.

@@ -1,4 +1,13 @@
+# Search engines and AI assistants are welcome here.
+# See /llms.txt for a structured summary of the clinic, its locations,
+# physicians and treatments.
+
 User-agent: *
 Allow: /
+
+# Content signals: this content may be indexed for search and used as input to
+# AI assistant answers, which is how many patients find the clinic.
+# No preference is stated on model training.
+Content-Signal: search=yes, ai-input=yes
 
 Sitemap: https://northyorkpainclinic.com/sitemap.xml
